@@ -1,0 +1,80 @@
+.b123{
+    display:flex;
+    justify-content: center;
+    margin: 10px;
+}
+.b456{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+     margin: 10px;
+    
+
+}
+.b789{
+    display:flex;
+    justify-content: center;
+     margin: 10px;
+    
+}
+
+.b0{
+    display: flex;
+    justify-content: center;
+}
+
+button{
+    margin: 10px;
+    height: 80px;
+    width: 80px;
+    color: rgb(50, 173, 161);
+    background-color:rgb(33, 33, 33);
+    border-radius: 10px;
+    font-size: x-large;
+    font-weight: 500;
+    transform: translateY(180px);
+
+}
+
+.operators{
+    transform: translate(920px,-427px);
+    display: flex;
+    flex-direction:column ;
+    gap: 9px;
+}
+
+.screen{
+    display: flex;
+    justify-content: center;
+    min-height: 70px;
+    width: 380px;
+    border: 2px solid black;
+    transform: translate(618px,170px);
+    font-size: xx-large;
+    font-weight: 300;
+    text-align: center;
+    padding-top: 20px;
+    word-break: break-all;
+    box-sizing: border-box;
+
+}
+#d{
+    transform:translate(804px,-450px)
+}
+#clear{
+    transform:translate(498px,-450px)
+}
+body{
+    background-color:rgb(44, 176, 154);
+    opacity: 0.99;
+}
+#be{
+    transform:translate(920px,-250px);
+}
+
+button:hover {
+    background-color: rgb(40, 40, 40); /* Makes the button slightly lighter */
+    transform: translateY(180px) scale(1.05); /* Scales the button up by 5% */
+    transition: all 0.2s ease-out;
+
+}

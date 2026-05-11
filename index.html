@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyCalc.</title>
+    <link rel="stylesheet" href="style.css">
+</head>    
+<body>
+<div class="calc">
+    <div class="screen"></div> 
+    <div class="buttons"> 
+        <div class="num">
+                       <div class="b123"> 
+                        
+                            <button id="b1" onclick="chnumber('1')">1</button>
+                            <button id="b2" onclick="chnumber('2')">2</button>
+                            <button id="b3" onclick="chnumber('3')">3</button>
+                       </div>
+                        <div class="b456">  
+                            <button id="b4" onclick="chnumber('4')">4</button>
+                            <button id="b5" onclick="chnumber('5')">5</button>
+                            <button id="b6" onclick="chnumber('6')">6</button>
+                        </div>
+                        <div class="b789">
+                            <button id="b7" onclick="chnumber('7')">7</button>
+                            <button id="b8" onclick="chnumber('8')">8</button>
+                            <button id="b9" onclick="chnumber('9')">9</button>
+                        </div>    
+                        <div class="b0"><button id="b0" onclick="chnumber('0')">0</button></div>
+        </div>
+        <div class="operators">
+            <button id="+" onclick="choperator('+')">+</button>
+            <button id="-" onclick="choperator('-')">-</button>
+            <button id="x" onclick="choperator('x')">x</button>
+            <button id="/" onclick="choperator('/')">/</button>
+        </div>
+        <div calss="be" > <button id="be" onclick="calculate()">=</button></div>
+        <div class="spl">
+            <button id="d" onclick="adddot()">.</button>
+            <button id="clear" onclick="clearelement()">X</button>
+        </div>
+    </div>
+</div>  
+
+
+    <script src="logic.js"></script>
+</body>
+</html>
